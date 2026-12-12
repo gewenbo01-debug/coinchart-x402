@@ -1,0 +1,27 @@
+{
+  "name": "coinchart-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key token price, market cap, supply, evenly-spaced DefiLlama price charts, multi-period % deltas, and 4-venue perp funding & OI oracle via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "coinchart-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "token-price-api",
+    "defillama-chart",
+    "market-cap",
+    "perp-funding-rate",
+    "open-interest",
+    "crypto-oracle",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
