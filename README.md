@@ -1,5 +1,7 @@
 # CoinChart x402 · Zero-Key Token Charts, Market Metrics & 4-Venue Perp Funding
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-coinchart-x402-6891f028/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-coinchart-x402-6891f028)
+
 Live token price, market cap, FDV, volume & supply, evenly-spaced DefiLlama price charts, multi-period `%` deltas, and 4-venue perpetual funding/OI oracle via Base USDC x402 & MCP.
 
 ## Links
